@@ -2,8 +2,6 @@
 
 namespace Davidakis\Fattura24SDK\Xml;
 
-use DOMDocument;
-use DOMElement;
 use Davidakis\Fattura24SDK\Data\CustomerData;
 use Davidakis\Fattura24SDK\Data\DeliveryData;
 use Davidakis\Fattura24SDK\Data\DocumentData;
@@ -12,6 +10,8 @@ use Davidakis\Fattura24SDK\Data\InvoiceData;
 use Davidakis\Fattura24SDK\Data\PaymentData;
 use Davidakis\Fattura24SDK\Data\RowData;
 use Davidakis\Fattura24SDK\Exceptions\ValidationException;
+use DOMDocument;
+use DOMElement;
 
 /**
  * XmlGenerator

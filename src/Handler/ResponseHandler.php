@@ -2,13 +2,13 @@
 
 namespace Davidakis\Fattura24SDK\Handler;
 
-use RuntimeException;
-use SimpleXMLElement;
 use Davidakis\Fattura24SDK\Response\GetChartOfAccountsResponse;
 use Davidakis\Fattura24SDK\Response\GetNumeratorsResponse;
 use Davidakis\Fattura24SDK\Response\GetTemplatesResponse;
 use Davidakis\Fattura24SDK\Response\SaveDocumentResponse;
 use Davidakis\Fattura24SDK\Response\TestKeyResponse;
+use RuntimeException;
+use SimpleXMLElement;
 
 /**
  * ResponseHandler

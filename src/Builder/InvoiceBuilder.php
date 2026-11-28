@@ -2,8 +2,6 @@
 
 namespace Davidakis\Fattura24SDK\Builder;
 
-use InvalidArgumentException;
-use LogicException;
 use Davidakis\Fattura24SDK\Data\{
     CustomerData,
     DeliveryData,
@@ -13,6 +11,8 @@ use Davidakis\Fattura24SDK\Data\{
     PaymentData,
     RowData
 };
+use InvalidArgumentException;
+use LogicException;
 
 /**
  * InvoiceBuilder - Fluent interface for building invoices
