@@ -10,7 +10,7 @@ namespace Davidakis\Fattura24SDK;
  */
 class Version
 {
-    public const CURRENT = '2.1.4';
+    public const CURRENT = '2.1.5';
 
     /**
      * Returns the SDK identifier string, suitable for use in HTTP headers
