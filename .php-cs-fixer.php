@@ -9,7 +9,7 @@ $finder = PhpCsFixer\Finder::create()
 return (new PhpCsFixer\Config())
     ->setRules([
         '@PSR12' => true,
-        '@PHP81Migration' => true,
+        '@PHP8x1Migration' => true,
         
         // Arrays
         'array_syntax' => ['syntax' => 'short'],
@@ -69,7 +69,7 @@ return (new PhpCsFixer\Config())
         'phpdoc_var_without_name' => true,
         
         // Functions
-        'function_typehint_space' => true,
+        'type_declaration_spaces' => ['elements' => ['function']],
         'return_type_declaration' => true,
         'void_return' => true,
         

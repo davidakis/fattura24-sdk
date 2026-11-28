@@ -1,6 +1,6 @@
 <?php
 
-namespace Davidakiss\Fattura24SDK\Response;
+namespace Davidakis\Fattura24SDK\Response;
 
 /**
  * GetNumeratorsResponse

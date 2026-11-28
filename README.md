@@ -531,7 +531,7 @@ Per supporto ufficiale Fattura24, visita [www.fattura24.com](https://www.fattura
 
 ---
 
-**Maintenuto da Simply IT**  
+**Mantenuto da Davidakis**  
 *L'informatica, semplicemente*
 
-[![Simply IT](https://img.shields.io/badge/Simply-IT-blue)](https://github.com/davidakis)
+[![Davidakis](https://img.shields.io/badge/Simply-IT-blue)](https://github.com/davidakis)
