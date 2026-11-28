@@ -416,9 +416,7 @@ function saveDocumentLegacy($client, $invoice) {
         'docType' => $response->docType,
     ];
 }
-```
 
-**Guida completa:** [UPGRADE.md](UPGRADE.md)
 
 ---
 
@@ -510,7 +508,7 @@ MIT License. Vedi [LICENSE](LICENSE) per dettagli.
 ## Credits
 
 - **Fattura24** per le API
-- **Sviluppatore:** [Simply IT](https://github.com/davidakis)
+- **Sviluppatore:** [Davidakis](https://github.com/davidakis)
 - **Contributori:** [Tutti i contributors](https://github.com/davidakis/fattura24-sdk/graphs/contributors)
 
 ---
