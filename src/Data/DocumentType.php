@@ -1,6 +1,6 @@
 <?php
 
-namespace Davidakisss\Fattura24SDK\Data;
+namespace Davidakis\Fattura24SDK\Data;
 
 /**
  * DocumentType

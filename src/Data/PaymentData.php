@@ -1,6 +1,6 @@
 <?php
 
-namespace Davidakiss\Fattura24SDK\Data;
+namespace Davidakis\Fattura24SDK\Data;
 
 /**
  * PaymentData

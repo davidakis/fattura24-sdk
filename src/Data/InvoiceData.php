@@ -1,8 +1,8 @@
 <?php
 
-namespace Davidakisssss\Fattura24SDK\Data;
+namespace Davidakis\Fattura24SDK\Data;
 
-use Davidakisssssss\Fattura24SDK\Exceptions\ValidationException;
+use Davidakis\Fattura24SDK\Exceptions\ValidationException;
 
 /**
  * InvoiceData

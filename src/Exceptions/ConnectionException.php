@@ -1,6 +1,6 @@
 <?php
 
-namespace Davidakiss\Fattura24SDK\Exceptions;
+namespace Davidakis\Fattura24SDK\Exceptions;
 
 use Throwable;
 
